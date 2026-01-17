@@ -57,25 +57,6 @@ const GENERAL_EXPLANATIONS: Record<string, {
     ]
   },
   
-  'sba': {
-    answer: 'State-based actions (SBAs) are automatic game actions that happen whenever a player would get priority.',
-    explanation: [
-      'SBAs are checked before any player gets priority.',
-      'Common SBAs:',
-      '• Creature with 0 or less toughness dies',
-      '• Creature with lethal damage marked on it dies',
-      '• Player with 0 or less life loses',
-      '• +1/+1 and -1/-1 counters on same permanent annihilate',
-      '• Legend rule (keep one, others go to graveyard)',
-      'SBAs don\'t use the stack and can\'t be responded to.',
-      'They repeat until no more SBAs apply.'
-    ],
-    citations: [
-      { rule: 'CR 704.3', text: 'SBAs are checked continuously', relevance: 'primary' },
-      { rule: 'CR 704.5', text: 'List of state-based actions', relevance: 'primary' }
-    ]
-  },
-  
   'turn': {
     answer: 'A turn has these phases: Beginning, Pre-combat Main, Combat, Post-combat Main, End.',
     explanation: [
@@ -161,6 +142,12 @@ const GENERAL_EXPLANATIONS: Record<string, {
 // GENERAL RULES HANDLER
 // ============================================================================
 
+// Alias mappings for terms that should match the same explanation
+const TOPIC_ALIASES: Record<string, string> = {
+  'sba': 'state-based',
+  'sbas': 'state-based',
+};
+
 export class GeneralRulesHandler {
   /**
    * Handle a GeneralRules intent
@@ -169,7 +156,7 @@ export class GeneralRulesHandler {
     const trace: string[] = ['GeneralRulesHandler.handle()'];
     const lower = intent.analyzer.normalized.lower;
 
-    // Try to match specific topics
+    // Try to match specific topics (including aliases)
     for (const [topic, explanation] of Object.entries(GENERAL_EXPLANATIONS)) {
       if (lower.includes(topic)) {
         trace.push(`Matched general rules topic: ${topic}`);
@@ -180,6 +167,23 @@ export class GeneralRulesHandler {
           citations: explanation.citations,
           trace
         };
+      }
+    }
+
+    // Check aliases
+    for (const [alias, canonicalTopic] of Object.entries(TOPIC_ALIASES)) {
+      if (lower.includes(alias)) {
+        const explanation = GENERAL_EXPLANATIONS[canonicalTopic];
+        if (explanation) {
+          trace.push(`Matched alias '${alias}' -> '${canonicalTopic}'`);
+          return {
+            success: true,
+            answer: explanation.answer,
+            explanation: explanation.explanation,
+            citations: explanation.citations,
+            trace
+          };
+        }
       }
     }
 

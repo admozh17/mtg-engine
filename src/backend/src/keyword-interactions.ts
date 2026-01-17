@@ -333,31 +333,22 @@ export class KeywordInteractionBrain {
    */
   tryAnswer(intent: RoutedIntent): EngineResponse | null {
     const keywords = normalizeKeywords(intent.foundKeywords);
-    
+
     if (keywords.length === 0) {
       return null;
     }
-    
+
     // Infer the context from the question text
     const context = this.inferContext(intent.text, keywords);
-    
-    // Try to find an exact match
-    let entry = this.findEntry(keywords, context);
-    
-    // If no exact match, try generic context
-    if (!entry && context !== 'generic') {
-      entry = this.findEntry(keywords, 'generic');
-    }
-    
-    // If still no match but we have 1 keyword, try single-keyword entries
-    if (!entry && keywords.length === 1) {
-      entry = this.findEntry(keywords, context) || this.findEntry(keywords, 'generic');
-    }
-    
+
+    // Try exact context match, then fallback to generic
+    const entry = this.findEntry(keywords, context)
+      ?? (context !== 'generic' ? this.findEntry(keywords, 'generic') : null);
+
     if (!entry) {
       return null;
     }
-    
+
     return {
       success: true,
       answer: entry.shortAnswer,

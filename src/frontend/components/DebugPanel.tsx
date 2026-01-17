@@ -16,15 +16,17 @@ interface DebugPanelProps {
 
 export function DebugPanel({ debug }: DebugPanelProps) {
   const [expandedSections, setExpandedSections] = useState<Set<string>>(new Set())
-  
-  const toggleSection = (section: string) => {
-    const newExpanded = new Set(expandedSections)
-    if (newExpanded.has(section)) {
-      newExpanded.delete(section)
-    } else {
-      newExpanded.add(section)
-    }
-    setExpandedSections(newExpanded)
+
+  const toggleSection = (section: string): void => {
+    setExpandedSections(prev => {
+      const next = new Set(prev)
+      if (next.has(section)) {
+        next.delete(section)
+      } else {
+        next.add(section)
+      }
+      return next
+    })
   }
   
   return (

@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useMemo } from 'react'
 
 interface Particle {
   id: number
@@ -10,23 +10,18 @@ interface Particle {
   size: number
 }
 
+function generateParticles(count: number): Particle[] {
+  return Array.from({ length: count }, (_, i) => ({
+    id: i,
+    x: Math.random() * 100,
+    delay: Math.random() * 8,
+    duration: 6 + Math.random() * 4,
+    size: 2 + Math.random() * 4,
+  }))
+}
+
 export function MagicParticles() {
-  const [particles, setParticles] = useState<Particle[]>([])
-  
-  useEffect(() => {
-    // Generate particles on mount
-    const newParticles: Particle[] = []
-    for (let i = 0; i < 20; i++) {
-      newParticles.push({
-        id: i,
-        x: Math.random() * 100,
-        delay: Math.random() * 8,
-        duration: 6 + Math.random() * 4,
-        size: 2 + Math.random() * 4,
-      })
-    }
-    setParticles(newParticles)
-  }, [])
+  const particles = useMemo(() => generateParticles(20), [])
   
   return (
     <div 

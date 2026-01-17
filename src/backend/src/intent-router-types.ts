@@ -133,14 +133,8 @@ export interface HandlerResult {
 // KEYWORD CONSTANTS
 // ============================================================================
 
-export const COMBAT_KEYWORDS = [
-  'flying', 'reach', 'deathtouch', 'lifelink', 'first strike', 'double strike',
-  'indestructible', 'trample', 'hexproof', 'shroud', 'ward', 'protection',
-  'vigilance', 'haste', 'menace', 'defender', 'flash', 'infect', 'wither'
-] as const;
-
-// NOTE: FAMOUS_CARDS has been replaced by card-database.ts
-// Use detectCardsInText() from card-database.ts instead
+// Re-export from types.ts to avoid duplication
+export { COMBAT_KEYWORDS } from './types.js';
 
 // ============================================================================
 // TYPE GUARDS

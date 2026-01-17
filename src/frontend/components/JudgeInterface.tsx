@@ -7,9 +7,6 @@ import { CitationCard } from './CitationCard'
 import { DebugPanel } from './DebugPanel'
 import { EngineResponse, EXAMPLE_QUESTIONS } from '@/types'
 
-// API endpoint - configure based on your backend
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3000'
-
 export function JudgeInterface() {
   const [question, setQuestion] = useState('')
   const [response, setResponse] = useState<EngineResponse | null>(null)
@@ -36,29 +33,24 @@ export function JudgeInterface() {
     }
   }, [response])
   
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault()
-    
+  const submitQuestion = async (): Promise<void> => {
     if (!question.trim() || isLoading) return
-    
+
     setIsLoading(true)
     setError(null)
     setResponse(null)
-    
+
     try {
-      // Use relative URL so Next.js proxy handles it
       const res = await fetch('/api/process', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ question: question.trim() }),
       })
-      
+
       if (!res.ok) {
         throw new Error(`Server error: ${res.status}`)
       }
-      
+
       const data: EngineResponse = await res.json()
       setResponse(data)
     } catch (err) {
@@ -67,17 +59,22 @@ export function JudgeInterface() {
       setIsLoading(false)
     }
   }
-  
-  const handleExampleClick = (example: string) => {
+
+  const handleSubmit = (e: React.FormEvent): void => {
+    e.preventDefault()
+    submitQuestion()
+  }
+
+  const handleExampleClick = (example: string): void => {
     setQuestion(example)
     setShowExamples(false)
     inputRef.current?.focus()
   }
-  
-  const handleKeyDown = (e: React.KeyboardEvent) => {
+
+  const handleKeyDown = (e: React.KeyboardEvent): void => {
     if (e.key === 'Enter' && !e.shiftKey) {
       e.preventDefault()
-      handleSubmit()
+      submitQuestion()
     }
   }
   

@@ -41,35 +41,26 @@ function parseArgs(args: string[]): CLIArgs {
     options: {},
     positional: []
   };
-  
-  let i = 1;
-  while (i < args.length) {
+
+  for (let i = 1; i < args.length; i++) {
     const arg = args[i];
-    
+
     if (arg.startsWith('--')) {
       const key = arg.slice(2);
       const nextArg = args[i + 1];
-      
-      if (nextArg && !nextArg.startsWith('-')) {
-        result.options[key] = nextArg;
-        i += 2;
-      } else {
-        result.options[key] = true;
-        i++;
-      }
+      const hasValue = nextArg && !nextArg.startsWith('-');
+
+      result.options[key] = hasValue ? nextArg : true;
+      if (hasValue) i++;
     } else if (arg.startsWith('-')) {
-      const key = arg.slice(1);
-      result.options[key] = true;
-      i++;
+      result.options[arg.slice(1)] = true;
     } else if (!result.subcommand) {
       result.subcommand = arg;
-      i++;
     } else {
       result.positional.push(arg);
-      i++;
     }
   }
-  
+
   return result;
 }
 

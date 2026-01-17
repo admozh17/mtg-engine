@@ -300,12 +300,10 @@ export class CombatResolutionHandler {
    * Parse blocker count from text like "two", "three", "2", "3"
    */
   private parseBlockerCount(text: string): number {
-    const lower = text.toLowerCase();
-    if (lower === 'two') return 2;
-    if (lower === 'three') return 3;
-    if (lower === 'four') return 4;
-    if (lower === 'five') return 5;
-    return parseInt(text) || 1;
+    const wordToNumber: Record<string, number> = {
+      two: 2, three: 3, four: 4, five: 5
+    };
+    return wordToNumber[text.toLowerCase()] ?? (parseInt(text) || 1);
   }
 
   /**

@@ -39,25 +39,8 @@ const CARD_INTERACTIONS: Record<string, CardInteractionEntry> = {
     ]
   },
   
-  // Blood Moon + Urborg
+  // Blood Moon + Urborg (key is alphabetically sorted, handler normalizes lookups)
   'blood moon+urborg': {
-    answer: 'Urborg loses its ability and becomes a Mountain. It can only tap for red mana.',
-    explanation: [
-      'Both Blood Moon and Urborg have type-changing effects (layer 4).',
-      'Blood Moon makes nonbasic lands Mountains.',
-      'Urborg is a nonbasic land, so it becomes a Mountain.',
-      'When it becomes a Mountain, it loses all abilities and gains "T: Add R".',
-      'Urborg\'s ability to make lands Swamps is lost.',
-      'All other nonbasic lands are also Mountains (only tapping for R).'
-    ],
-    citations: [
-      { rule: 'CR 613.1d', text: 'Layer 4: Type-changing effects', relevance: 'primary' },
-      { rule: 'CR 305.7', text: 'Basic land types grant intrinsic mana abilities', relevance: 'primary' },
-      { rule: 'CR 613.7', text: 'Dependency: Blood Moon\'s effect depends on Urborg\'s', relevance: 'primary' }
-    ]
-  },
-  
-  'urborg+blood moon': {
     answer: 'Urborg loses its ability and becomes a Mountain. It can only tap for red mana.',
     explanation: [
       'Both Blood Moon and Urborg have type-changing effects (layer 4).',
@@ -90,24 +73,8 @@ const CARD_INTERACTIONS: Record<string, CardInteractionEntry> = {
     ]
   },
   
-  // Blood Moon + Dryad of the Ilysian Grove
+  // Blood Moon + Dryad of the Ilysian Grove (key is alphabetically sorted)
   'blood moon+dryad of the ilysian grove': {
-    answer: 'The result depends on timestamps. The newer effect wins in layer 4.',
-    explanation: [
-      'Both have type-changing effects in layer 4.',
-      'Dryad makes lands all basic land types (in addition to other types).',
-      'Blood Moon makes nonbasic lands Mountains (losing other types).',
-      'If Blood Moon entered first: Dryad\'s effect wins → lands are all types.',
-      'If Dryad entered first: Blood Moon\'s effect wins → nonbasics are only Mountains.',
-      'Note: Dependency doesn\'t apply because neither effect changes what the other applies to.'
-    ],
-    citations: [
-      { rule: 'CR 613.1d', text: 'Layer 4: Type-changing effects', relevance: 'primary' },
-      { rule: 'CR 613.7m', text: 'Timestamp order as tiebreaker', relevance: 'primary' }
-    ]
-  },
-  
-  'dryad of the ilysian grove+blood moon': {
     answer: 'The result depends on timestamps. The newer effect wins in layer 4.',
     explanation: [
       'Both have type-changing effects in layer 4.',
@@ -152,7 +119,7 @@ export class CardInteractionHandler {
    */
   handle(intent: RoutedIntent): HandlerResult {
     const trace: string[] = ['CardInteractionHandler.handle()'];
-    const { cards, analyzer } = intent;
+    const { cards } = intent;
 
     if (cards.length < 2) {
       return {
@@ -168,16 +135,16 @@ export class CardInteractionHandler {
       };
     }
 
-    // Build a lookup key from card names
-    const cardNames = cards
+    // Build a lookup key from card names (always sorted alphabetically for consistent lookup)
+    const cardKey = cards
       .map(c => (c.canonicalGuess || c.rawText).toLowerCase().trim())
       .sort()
       .join('+');
 
-    trace.push(`Looking up interaction: ${cardNames}`);
+    trace.push(`Looking up interaction: ${cardKey}`);
 
     // Check our known interactions database
-    const interaction = CARD_INTERACTIONS[cardNames];
+    const interaction = CARD_INTERACTIONS[cardKey];
     if (interaction) {
       trace.push('Found in known interactions database');
       return {
@@ -185,24 +152,6 @@ export class CardInteractionHandler {
         answer: interaction.answer,
         explanation: interaction.explanation,
         citations: interaction.citations,
-        trace
-      };
-    }
-
-    // Try alternate key orderings
-    const altKey = cards
-      .map(c => (c.canonicalGuess || c.rawText).toLowerCase().trim())
-      .reverse()
-      .join('+');
-    
-    const altInteraction = CARD_INTERACTIONS[altKey];
-    if (altInteraction) {
-      trace.push('Found in known interactions database (alternate order)');
-      return {
-        success: true,
-        answer: altInteraction.answer,
-        explanation: altInteraction.explanation,
-        citations: altInteraction.citations,
         trace
       };
     }
