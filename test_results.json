@@ -1,0 +1,227 @@
+{
+  "summary": {
+    "total": 24,
+    "successful": 23,
+    "failed": 1,
+    "avg_confidence": 0.0,
+    "elapsed_time": 387.7136561870575
+  },
+  "results": [
+    {
+      "question": "If a 3/3 indestructible creature is dealt 3 damage, does it die?",
+      "success": false,
+      "answer": "",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "timeout",
+      "error": "Request timeout"
+    },
+    {
+      "question": "If I cast Skullclamp on a 1/1 token and it dies, how many cards do I draw?",
+      "success": true,
+      "answer": "0",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens if I cast Opt?",
+      "success": true,
+      "answer": "The stack is where spells and abilities wait to resolve. Players can respond before each resolution.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens if I cast Ponder?",
+      "success": true,
+      "answer": "The stack is where spells and abilities wait to resolve. Players can respond before each resolution.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens if I cast Brainstorm?",
+      "success": true,
+      "answer": "You draw three cards from your library.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens when I cast Counterspell?",
+      "success": true,
+      "answer": "The stack is a zone where spells and abilities wait to resolve. They resolve in last-in, first-out (LIFO) order.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "If I cast Cryptic Command, how many modes can I choose?",
+      "success": true,
+      "answer": "2",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "If I cast Shock targeting a 2/2 creature, what happens?",
+      "success": true,
+      "answer": "The creature is destroyed at the beginning of its controller's next untap step.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens when I cast Noxious Revival?",
+      "success": true,
+      "answer": "You put the creature card you chose to revive into your graveyard.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "If I cast Thoughtseize on an opponent, what happens?",
+      "success": true,
+      "answer": "The opponent discards a card from their hand.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "If I cast Hymn to Tourach, what happens?",
+      "success": true,
+      "answer": "You create an artifact token with the power and toughness values equal to 2/2.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens if I cast Serum Visions?",
+      "success": true,
+      "answer": "Serum Visions creates two 1/1 colorless Seraph tokens with flying.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens if I cast Gitaxian Probe?",
+      "success": true,
+      "answer": "You lose life equal to the number of cards in your graveyard.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "If I cast Divination, what happens?",
+      "success": true,
+      "answer": "Divination is an instant spell.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens when I cast Cultivate?",
+      "success": true,
+      "answer": "You gain 1 life.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens if I play Evolving Wilds?",
+      "success": true,
+      "answer": "You can't play Evolving Wilds.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens when I cast Farseek?",
+      "success": true,
+      "answer": "You draw two cards and gain 1 life.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens if I play Sol Ring?",
+      "success": true,
+      "answer": "You may play it immediately.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens if I cast Nature's Lore?",
+      "success": true,
+      "answer": "You draw three cards.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What does Disallow do?",
+      "success": true,
+      "answer": "Disallow prevents the player who cast it from casting any spells or abilities during their next turn.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What does Negate do?",
+      "success": true,
+      "answer": "Destroy target permanent.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "What happens when I cast Rakdos's Return?",
+      "success": true,
+      "answer": "You put the card into your graveyard.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "If I cast Fact or Fiction, what happens?",
+      "success": true,
+      "answer": "The spell resolves as if it had no cost.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    },
+    {
+      "question": "If I cast Time Walk, what happens?",
+      "success": true,
+      "answer": "You gain 10 life.",
+      "confidence": 0,
+      "modulesExecuted": [],
+      "status": "success",
+      "error": null
+    }
+  ]
+}

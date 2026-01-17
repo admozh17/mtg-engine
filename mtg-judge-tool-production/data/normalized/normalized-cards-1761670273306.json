@@ -1,0 +1,3218 @@
+[
+  {
+    "name": "Plains",
+    "processed": {
+      "segments": [
+        {
+          "text": "({T}: Add {W}. )",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "W"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-13",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {W}. )"
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Mountain",
+    "processed": {
+      "segments": [
+        {
+          "text": "({T}: Add {R}. )",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "R"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-14",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {R}. )"
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Island",
+    "processed": {
+      "segments": [
+        {
+          "text": "({T}: Add {U}. )",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "U"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-15",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {U}. )"
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Swamp",
+    "processed": {
+      "segments": [
+        {
+          "text": "({T}: Add {B}. )",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "B"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-16",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {B}. )"
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Forest",
+    "processed": {
+      "segments": [
+        {
+          "text": "({T}: Add {G}. )",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "G"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-17",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {G}. )"
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Blood Crypt",
+    "processed": {
+      "segments": [
+        {
+          "text": "As this land enters, you may pay 2 life. If you don't, it enters tapped.",
+          "type": "replacement",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "B",
+          "R"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [
+        {
+          "id": "effect-18",
+          "when": {
+            "eventType": "enterBattlefield",
+            "source": {
+              "subject": "self"
+            }
+          },
+          "transform": {
+            "additionalEffect": "you may pay 2 life. If you don't, it enters tapped."
+          },
+          "policy": "mandatory",
+          "selfReplacement": true
+        }
+      ],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Mutavault",
+    "processed": {
+      "segments": [
+        {
+          "text": "{T}: Add {C}.",
+          "type": "activated",
+          "index": 0
+        },
+        {
+          "text": "{1}: This land becomes a 2/2 creature with all creature types until end of turn.",
+          "type": "activated",
+          "index": 0
+        },
+        {
+          "text": "It's still a land.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "C",
+          "1"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-19",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {C}."
+          },
+          "speed": "mana"
+        },
+        {
+          "id": "effect-20",
+          "cost": {
+            "mana": "{1}"
+          },
+          "effect": {
+            "text": "This land becomes a 2/2 creature with all creature types until end of turn."
+          },
+          "speed": "instant"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Darksteel Citadel",
+    "processed": {
+      "segments": [
+        {
+          "text": "Indestructible",
+          "type": "keyword",
+          "index": 0
+        },
+        {
+          "text": "{T}: Add {C}.",
+          "type": "activated",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "indestructible"
+        ],
+        "manaSymbols": [
+          "T",
+          "C"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-21",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {C}."
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [
+        "indestructible"
+      ],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Valakut, the Molten Pinnacle",
+    "processed": {
+      "segments": [
+        {
+          "text": "This land enters tapped.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "Whenever a Mountain you control enters, if you control at least five other Mountains, you may have this land deal 3 damage to any target.",
+          "type": "triggered",
+          "index": 0
+        },
+        {
+          "text": "{T}: Add {R}.",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "R"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-22",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {R}."
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Urza's Saga",
+    "processed": {
+      "segments": [
+        {
+          "text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III. )",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "I — This Saga gains \"{T}: Add {C}. \"",
+          "type": "chapter",
+          "index": 1
+        },
+        {
+          "text": "II — This Saga gains \"{2}, {T}: Create a 0/0 colorless Construct artifact creature token with 'This token gets +1/+1 for each artifact you control. '\"",
+          "type": "chapter",
+          "index": 2
+        },
+        {
+          "text": "III — Search your library for an artifact card with mana cost {0} or {1}, put it onto the battlefield, then shuffle.",
+          "type": "chapter",
+          "index": 3
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "C",
+          "2",
+          "0",
+          "1"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Cabal Coffers",
+    "processed": {
+      "segments": [
+        {
+          "text": "{2}, {T}: Add {B} for each Swamp you control.",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "2",
+          "T",
+          "B"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-23",
+          "cost": {
+            "mana": "{2}{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {B} for each Swamp you control."
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Gaea's Cradle",
+    "processed": {
+      "segments": [
+        {
+          "text": "{T}: Add {G} for each creature you control.",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "G"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-24",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {G} for each creature you control."
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Tolarian Academy",
+    "processed": {
+      "segments": [
+        {
+          "text": "{T}: Add {U} for each artifact you control.",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "U"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-25",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {U} for each artifact you control."
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Serra Angel",
+    "processed": {
+      "segments": [
+        {
+          "text": "Flying",
+          "type": "keyword",
+          "index": 0
+        },
+        {
+          "text": "Vigilance",
+          "type": "keyword",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "flying",
+          "vigilance"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [
+        "flying",
+        "vigilance"
+      ],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Grizzly Bears",
+    "processed": {
+      "segments": [],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Kalonian Tusker",
+    "processed": {
+      "segments": [],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Dark Confidant",
+    "processed": {
+      "segments": [
+        {
+          "text": "At the beginning of your upkeep, reveal the top card of your library and put that card into your hand.",
+          "type": "triggered",
+          "index": 0
+        },
+        {
+          "text": "You lose life equal to its mana value.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [
+        {
+          "id": "effect-26",
+          "eventPattern": {
+            "eventType": "enterBattlefield",
+            "source": {
+              "subject": "self"
+            }
+          },
+          "effect": {
+            "text": "reveal the top card of your library and put that card into your hand."
+          }
+        }
+      ],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Eternal Witness",
+    "processed": {
+      "segments": [
+        {
+          "text": "When this creature enters, you may return target card from your graveyard to your hand.",
+          "type": "triggered",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Snapcaster Mage",
+    "processed": {
+      "segments": [
+        {
+          "text": "Flash",
+          "type": "keyword",
+          "index": 0
+        },
+        {
+          "text": "When this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.",
+          "type": "triggered",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "flash",
+          "flashback"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Bloodbraid Elf",
+    "processed": {
+      "segments": [
+        {
+          "text": "Haste (This creature can attack and {T} as soon as it comes under your control. )",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "Cascade",
+          "type": "keyword",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "haste",
+          "cascade"
+        ],
+        "manaSymbols": [
+          "T"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Goblin Rabblemaster",
+    "processed": {
+      "segments": [
+        {
+          "text": "Other Goblin creatures you control attack each combat if able.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "At the beginning of combat on your turn, create a 1/1 red Goblin creature token with haste.",
+          "type": "triggered",
+          "index": 0
+        },
+        {
+          "text": "Whenever this creature attacks, it gets +1/+0 until end of turn for each other attacking Goblin.",
+          "type": "triggered",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "haste"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [
+        {
+          "id": "effect-27",
+          "eventPattern": {
+            "eventType": "enterBattlefield",
+            "source": {
+              "subject": "self"
+            }
+          },
+          "effect": {
+            "text": "create a 1/1 red Goblin creature token with haste."
+          }
+        }
+      ],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Staff of Domination",
+    "processed": {
+      "segments": [
+        {
+          "text": "{1}: Untap this artifact.",
+          "type": "activated",
+          "index": 0
+        },
+        {
+          "text": "{2}, {T}: You gain 1 life.",
+          "type": "activated",
+          "index": 0
+        },
+        {
+          "text": "{3}, {T}: Untap target creature.",
+          "type": "activated",
+          "index": 0
+        },
+        {
+          "text": "{4}, {T}: Tap target creature.",
+          "type": "activated",
+          "index": 0
+        },
+        {
+          "text": "{5}, {T}: Draw a card.",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "1",
+          "2",
+          "T",
+          "3",
+          "4",
+          "5"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-28",
+          "cost": {
+            "mana": "{1}"
+          },
+          "effect": {
+            "text": "Untap this artifact."
+          },
+          "speed": "instant"
+        },
+        {
+          "id": "effect-29",
+          "cost": {
+            "mana": "{2}{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "You gain 1 life."
+          },
+          "speed": "instant"
+        },
+        {
+          "id": "effect-30",
+          "cost": {
+            "mana": "{3}{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Untap target creature."
+          },
+          "speed": "instant"
+        },
+        {
+          "id": "effect-31",
+          "cost": {
+            "mana": "{4}{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Tap target creature."
+          },
+          "speed": "instant"
+        },
+        {
+          "id": "effect-32",
+          "cost": {
+            "mana": "{5}{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Draw a card."
+          },
+          "speed": "instant"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Tarmogoyf",
+    "processed": {
+      "segments": [
+        {
+          "text": "Tarmogoyf's power is equal to the number of card types among cards in all graveyards and its toughness is equal to that number plus 1.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [
+        {
+          "id": "effect-33",
+          "characteristic": "power",
+          "formula": "count(zone:graveyard)",
+          "scope": "allZones",
+          "layer": 7,
+          "subLayer": "7a"
+        },
+        {
+          "id": "effect-34",
+          "characteristic": "toughness",
+          "formula": "prev + 1",
+          "scope": "allZones",
+          "layer": 7,
+          "subLayer": "7a"
+        }
+      ],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Serra Avatar",
+    "processed": {
+      "segments": [
+        {
+          "text": "Serra Avatar's power and toughness are each equal to your life total.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "When Serra Avatar is put into a graveyard from anywhere, shuffle it into its owner's library.",
+          "type": "triggered",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [
+        {
+          "id": "effect-35",
+          "layer": 4,
+          "appliesTo": {
+            "zone": "battlefield"
+          },
+          "change": {
+            "type": "type",
+            "changes": {
+              "setTypes": []
+            }
+          },
+          "duration": {
+            "type": "whileOnBattlefield"
+          },
+          "timestampPolicy": "onEnter",
+          "dependencyKeysChanged": [],
+          "dependencyKeysRead": []
+        }
+      ],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Primordial Hydra",
+    "processed": {
+      "segments": [
+        {
+          "text": "This creature enters with X +1/+1 counters on it.",
+          "type": "spell",
+          "index": 0
+        },
+        {
+          "text": "At the beginning of your upkeep, double the number of +1/+1 counters on this creature.",
+          "type": "triggered",
+          "index": 0
+        },
+        {
+          "text": "This creature has trample as long as it has ten or more +1/+1 counters on it.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "trample"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [
+        {
+          "id": "effect-36",
+          "eventPattern": {
+            "eventType": "enterBattlefield",
+            "source": {
+              "subject": "self"
+            }
+          },
+          "effect": {
+            "text": "double the number of +1/+1 counters on this creature."
+          }
+        }
+      ],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Lightning Bolt",
+    "processed": {
+      "segments": [
+        {
+          "text": "Lightning Bolt deals 3 damage to any target.",
+          "type": "spell",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Counterspell",
+    "processed": {
+      "segments": [
+        {
+          "text": "Counter target spell.",
+          "type": "spell",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Path to Exile",
+    "processed": {
+      "segments": [
+        {
+          "text": "Exile target creature.",
+          "type": "spell",
+          "index": 0
+        },
+        {
+          "text": "Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Swords to Plowshares",
+    "processed": {
+      "segments": [
+        {
+          "text": "Exile target creature.",
+          "type": "spell",
+          "index": 0
+        },
+        {
+          "text": "Its controller gains life equal to its power.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Giant Growth",
+    "processed": {
+      "segments": [
+        {
+          "text": "Target creature gets +3/+3 until end of turn.",
+          "type": "spell",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [
+        {
+          "id": "effect-37",
+          "layer": 7,
+          "subLayer": "7b",
+          "appliesTo": {
+            "zone": "battlefield",
+            "types": [
+              "Creature"
+            ]
+          },
+          "change": {
+            "type": "pt",
+            "changes": {
+              "operation": "modify",
+              "powerModifier": 3,
+              "toughnessModifier": 3
+            }
+          },
+          "duration": {
+            "type": "untilEndOfTurn"
+          },
+          "timestampPolicy": "onResolve",
+          "dependencyKeysChanged": [],
+          "dependencyKeysRead": [
+            "isCreature"
+          ]
+        }
+      ],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Lightning Helix",
+    "processed": {
+      "segments": [
+        {
+          "text": "Lightning Helix deals 3 damage to any target and you gain 3 life.",
+          "type": "spell",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Hero's Downfall",
+    "processed": {
+      "segments": [
+        {
+          "text": "Destroy target creature or planeswalker.",
+          "type": "spell",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Damnation",
+    "processed": {
+      "segments": [
+        {
+          "text": "Destroy all creatures.",
+          "type": "spell",
+          "index": 0
+        },
+        {
+          "text": "They can't be regenerated.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "regenerate"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Wrath of God",
+    "processed": {
+      "segments": [
+        {
+          "text": "Destroy all creatures.",
+          "type": "spell",
+          "index": 0
+        },
+        {
+          "text": "They can't be regenerated.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "regenerate"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Thoughtseize",
+    "processed": {
+      "segments": [],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Inquisition of Kozilek",
+    "processed": {
+      "segments": [],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Ancestral Recall",
+    "processed": {
+      "segments": [
+        {
+          "text": "Target player draws three cards.",
+          "type": "spell",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Time Walk",
+    "processed": {
+      "segments": [
+        {
+          "text": "Take an extra turn after this one.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Rest in Peace",
+    "processed": {
+      "segments": [
+        {
+          "text": "When this enchantment enters, exile all graveyards. If a card or token would be put into a graveyard from anywhere, exile it instead.",
+          "type": "triggered",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [
+        {
+          "id": "effect-38",
+          "when": {
+            "eventType": "moveZone",
+            "toZone": "graveyard",
+            "source": {
+              "zone": "battlefield",
+              "token": true
+            }
+          },
+          "transform": {
+            "changeZone": "exile"
+          },
+          "policy": "mandatory"
+        }
+      ],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Blood Moon",
+    "processed": {
+      "segments": [
+        {
+          "text": "Nonbasic lands are Mountains.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [
+        {
+          "id": "effect-39",
+          "layer": 4,
+          "appliesTo": {
+            "zone": "battlefield",
+            "types": [
+              "Land"
+            ],
+            "nonbasic": true
+          },
+          "change": {
+            "type": "type",
+            "changes": {
+              "setSubtypes": [
+                "Mountain"
+              ]
+            }
+          },
+          "duration": {
+            "type": "whileOnBattlefield"
+          },
+          "timestampPolicy": "onEnter",
+          "dependencyKeysChanged": [
+            "hasSubtype:Mountain",
+            "hasBasicLandType"
+          ],
+          "dependencyKeysRead": [
+            "isLand",
+            "isNonbasic"
+          ]
+        },
+        {
+          "id": "effect-39-ability-removal",
+          "layer": 6,
+          "appliesTo": {
+            "zone": "battlefield",
+            "types": [
+              "Land"
+            ],
+            "nonbasic": true
+          },
+          "change": {
+            "type": "ability",
+            "changes": {
+              "removeAll": true,
+              "addFromSubtype": true
+            }
+          },
+          "duration": {
+            "type": "whileOnBattlefield"
+          },
+          "timestampPolicy": "onEnter",
+          "dependencyKeysChanged": [
+            "hasAbilities"
+          ],
+          "dependencyKeysRead": [
+            "hasBasicLandType",
+            "isLand",
+            "isNonbasic"
+          ]
+        }
+      ],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": [
+        {
+          "effectId": "effect-39",
+          "triggers": "hasBasicLandType",
+          "requires": "isLand"
+        },
+        {
+          "effectId": "effect-39-ability-removal",
+          "triggers": "hasAbilities",
+          "requires": "hasBasicLandType"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Humility",
+    "processed": {
+      "segments": [
+        {
+          "text": "All creatures lose all abilities and have base power and toughness 1/1.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Propaganda",
+    "processed": {
+      "segments": [
+        {
+          "text": "Creatures can't attack you unless their controller pays {2} for each creature they control that's attacking you.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "2"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Black Lotus",
+    "processed": {
+      "segments": [
+        {
+          "text": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-40",
+          "cost": {
+            "mana": "{T}",
+            "tap": true,
+            "sacrifice": true,
+            "sacrificeType": "this"
+          },
+          "effect": {
+            "text": "Add three mana of any one color."
+          },
+          "speed": "instant"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Sol Ring",
+    "processed": {
+      "segments": [
+        {
+          "text": "{T}: Add {C}{C}.",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "C"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-41",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {C}{C}."
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Mox Pearl",
+    "processed": {
+      "segments": [
+        {
+          "text": "{T}: Add {W}.",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T",
+          "W"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-42",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {W}."
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Aether Vial",
+    "processed": {
+      "segments": [
+        {
+          "text": "At the beginning of your upkeep, you may put a charge counter on this artifact.",
+          "type": "triggered",
+          "index": 0
+        },
+        {
+          "text": "{T}: You may put a creature card with mana value equal to the number of charge counters on this artifact from your hand onto the battlefield.",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "T"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [
+        {
+          "id": "effect-43",
+          "eventPattern": {
+            "eventType": "enterBattlefield",
+            "source": {
+              "subject": "self"
+            }
+          },
+          "effect": {
+            "text": "you may put a charge counter on this artifact."
+          }
+        }
+      ],
+      "activated": [
+        {
+          "id": "effect-44",
+          "cost": {
+            "mana": "{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "You may put a creature card with mana value equal to the number of charge counters on this artifact from your hand onto the battlefield."
+          },
+          "speed": "instant"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Jace, the Mind Sculptor",
+    "processed": {
+      "segments": [
+        {
+          "text": "+2: Look at the top card of target player's library.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "You may put that card on the bottom of that player's library.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "0: Draw three cards, then put two cards from your hand on top of your library in any order.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "−1: Return target creature to its owner's hand.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "−12: Exile all cards from target player's library, then that player shuffles their hand into their library.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Liliana of the Veil",
+    "processed": {
+      "segments": [
+        {
+          "text": "+1: Each player discards a card.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "−2: Target player sacrifices a creature.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "−6: Separate all permanents target player controls into two piles.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "That player sacrifices all permanents in the pile of their choice.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Karn Liberated",
+    "processed": {
+      "segments": [
+        {
+          "text": "+4: Target player exiles a card from their hand.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "−3: Exile target permanent.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "−14: Restart the game, leaving in exile all non-Aura permanent cards exiled with Karn.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "Then put those cards onto the battlefield under your control.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Urza, Lord High Artificer",
+    "processed": {
+      "segments": [
+        {
+          "text": "When Urza enters, create a 0/0 colorless Construct artifact creature token with \"This token gets +1/+1 for each artifact you control. \"",
+          "type": "triggered",
+          "index": 0
+        },
+        {
+          "text": "Tap an untapped artifact you control: Add {U}. {5}: Shuffle your library, then exile the top card. Until end of turn, you may play that card without paying its mana cost.",
+          "type": "activated",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "U",
+          "5"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-45",
+          "cost": {
+            "tap": true
+          },
+          "effect": {
+            "text": "Add {U}. {5}: Shuffle your library, then exile the top card. Until end of turn, you may play that card without paying its mana cost."
+          },
+          "speed": "mana"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Akroma, Angel of Wrath",
+    "processed": {
+      "segments": [
+        {
+          "text": "Flying, first strike, vigilance, trample, haste, protection from black and from red",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "flying",
+          "first strike",
+          "haste",
+          "trample",
+          "vigilance",
+          "protection"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Oblivion Ring",
+    "processed": {
+      "segments": [
+        {
+          "text": "When this enchantment enters, exile another target nonland permanent.",
+          "type": "triggered",
+          "index": 0
+        },
+        {
+          "text": "When this enchantment leaves the battlefield, return the exiled card to the battlefield under its owner's control.",
+          "type": "triggered",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Banishing Light",
+    "processed": {
+      "segments": [
+        {
+          "text": "When this enchantment enters, exile target nonland permanent an opponent controls until this enchantment leaves the battlefield.",
+          "type": "triggered",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Lightning Greaves",
+    "processed": {
+      "segments": [
+        {
+          "text": "Equipped creature has haste and shroud.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "Equip {0}",
+          "type": "static",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "haste",
+          "shroud"
+        ],
+        "manaSymbols": [
+          "0"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Acidic Slime",
+    "processed": {
+      "segments": [
+        {
+          "text": "Deathtouch",
+          "type": "keyword",
+          "index": 0
+        },
+        {
+          "text": "When this creature enters, destroy target artifact, enchantment, or land.",
+          "type": "triggered",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "deathtouch"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [
+        "deathtouch"
+      ],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Stinkweed Imp",
+    "processed": {
+      "segments": [
+        {
+          "text": "Flying",
+          "type": "keyword",
+          "index": 0
+        },
+        {
+          "text": "Whenever this creature deals combat damage to a creature, destroy that creature. Dredge 5",
+          "type": "triggered",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "flying",
+          "dredge"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [
+        "flying"
+      ],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Saheeli's Artistry",
+    "processed": {
+      "segments": [
+        {
+          "text": "Create a token that's a copy of target artifact.",
+          "type": "modal",
+          "index": 0
+        },
+        {
+          "text": "Create a token that's a copy of target creature, except it's an artifact in addition to its other types.",
+          "type": "modal",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Celestus Sanctifier",
+    "processed": {
+      "segments": [
+        {
+          "text": "If it's neither day nor night, it becomes day as this creature enters.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "Whenever day becomes night or night becomes day, look at the top two cards of your library.",
+          "type": "triggered",
+          "index": 0
+        },
+        {
+          "text": "Put one of them into your graveyard.",
+          "type": "spell",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Land's Edge",
+    "processed": {
+      "segments": [
+        {
+          "text": "Discard a card: If the discarded card was a land card, this enchantment deals 2 damage to target player or planeswalker.",
+          "type": "activated",
+          "index": 0
+        },
+        {
+          "text": "Any player may activate this ability.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-46",
+          "cost": {
+            "discard": true
+          },
+          "effect": {
+            "text": "If the discarded card was a land card, this enchantment deals 2 damage to target player or planeswalker."
+          },
+          "speed": "instant"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Captain of the Watch",
+    "processed": {
+      "segments": [
+        {
+          "text": "Vigilance",
+          "type": "keyword",
+          "index": 0
+        },
+        {
+          "text": "Other Soldier creatures you control get +1/+1 and have vigilance. When this creature enters, create three 1/1 white Soldier creature tokens.",
+          "type": "static",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "vigilance"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [
+        "vigilance"
+      ],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Scavenger Hunt",
+    "processed": {
+      "segments": [
+        {
+          "text": "Visit — Choose \"a creature wearing a hat, \" \"a book or scroll, \" or \"teeth\" at random.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "You have ten seconds to search your library and reveal a card with the chosen item in its art. If you do, claim the prize! Then shuffle.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "Prize — You get {TK}{TK}, then you may put a sticker on a nonland permanent you own.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "Sacrifice Scavenger Hunt and open an Attraction.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "TK"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Bringer of the Last Gift",
+    "processed": {
+      "segments": [
+        {
+          "text": "Flying",
+          "type": "keyword",
+          "index": 0
+        },
+        {
+          "text": "When this creature enters, if you cast it, each player sacrifices all other creatures they control. Then each player returns all creature cards from their graveyard that weren't put there this way to the battlefield.",
+          "type": "triggered",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "flying"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [
+        "flying"
+      ],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Jace's Mindseeker",
+    "processed": {
+      "segments": [
+        {
+          "text": "Flying",
+          "type": "keyword",
+          "index": 0
+        },
+        {
+          "text": "When this creature enters, target opponent mills five cards. You may cast an instant or sorcery spell from among them without paying its mana cost.",
+          "type": "triggered",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "flying"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [
+        "flying"
+      ],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Songbirds' Blessing",
+    "processed": {
+      "segments": [
+        {
+          "text": "Enchant creature",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "Whenever enchanted creature attacks, reveal cards from the top of your library until you reveal an Aura card. You may put that card onto the battlefield. If you don't, put it into your hand. Put the rest on the bottom of your library in a random order.",
+          "type": "triggered",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Downpour",
+    "processed": {
+      "segments": [
+        {
+          "text": "Tap up to three target creatures.",
+          "type": "spell",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Bontu the Glorified",
+    "processed": {
+      "segments": [
+        {
+          "text": "Menace, indestructible",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "Bontu can't attack or block unless a creature died under your control this turn. {1}{B}, Sacrifice another creature: Scry 1. Each opponent loses 1 life and you gain 1 life.",
+          "type": "activated",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "indestructible",
+          "menace"
+        ],
+        "manaSymbols": [
+          "1",
+          "B"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-47",
+          "cost": {
+            "mana": "{1}{B}",
+            "sacrifice": true,
+            "sacrificeType": "another"
+          },
+          "effect": {
+            "text": "Scry 1. Each opponent loses 1 life and you gain 1 life."
+          },
+          "speed": "instant"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Azure Drake",
+    "processed": {
+      "segments": [
+        {
+          "text": "Flying",
+          "type": "keyword",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "flying"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [
+        "flying"
+      ],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Goblin Wardriver",
+    "processed": {
+      "segments": [
+        {
+          "text": "Battle cry (Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn. )",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Mirozel",
+    "processed": {
+      "segments": [
+        {
+          "text": "Flying",
+          "type": "keyword",
+          "index": 0
+        },
+        {
+          "text": "When this creature becomes the target of a spell or ability, return this creature to its owner's hand.",
+          "type": "triggered",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "flying"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [
+        "flying"
+      ],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Festering Wound",
+    "processed": {
+      "segments": [
+        {
+          "text": "Enchant creature",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "At the beginning of your upkeep, you may put an infection counter on this Aura. At the beginning of the upkeep of enchanted creature's controller, this Aura deals X damage to that player, where X is the number of infection counters on this Aura.",
+          "type": "triggered",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "infect"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [
+        {
+          "id": "effect-48",
+          "eventPattern": {
+            "eventType": "enterBattlefield",
+            "source": {
+              "subject": "self"
+            }
+          },
+          "effect": {
+            "text": "you may put an infection counter on this Aura. At the beginning of the upkeep of enchanted creature's controller, this Aura deals X damage to that player, where X is the number of infection counters on this Aura."
+          }
+        }
+      ],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Marit Lage's Slumber",
+    "processed": {
+      "segments": [
+        {
+          "text": "Whenever Marit Lage's Slumber or another snow permanent you control enters, scry 1.",
+          "type": "triggered",
+          "index": 0
+        },
+        {
+          "text": "At the beginning of your upkeep, if you control ten or more snow permanents, sacrifice Marit Lage's Slumber. If you do, create Marit Lage, a legendary 20/20 black Avatar creature token with flying and indestructible.",
+          "type": "triggered",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "flying",
+          "indestructible"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [
+        {
+          "id": "effect-49",
+          "eventPattern": {
+            "eventType": "enterBattlefield",
+            "source": {
+              "subject": "self"
+            }
+          },
+          "effect": {
+            "text": "if you control ten or more snow permanents, sacrifice Marit Lage's Slumber. If you do, create Marit Lage, a legendary 20/20 black Avatar creature token with flying and indestructible."
+          }
+        }
+      ],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Gorehorn Raider",
+    "processed": {
+      "segments": [
+        {
+          "text": "Raid — When this creature enters, if you attacked this turn, this creature deals 2 damage to any target.",
+          "type": "static",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "raid"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Fallen Askari",
+    "processed": {
+      "segments": [
+        {
+          "text": "Flanking",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "This creature can't block.",
+          "type": "static",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Essence Backlash",
+    "processed": {
+      "segments": [
+        {
+          "text": "Counter target creature spell.",
+          "type": "spell",
+          "index": 0
+        },
+        {
+          "text": "Essence Backlash deals damage equal to that spell's power to its controller.",
+          "type": "spell",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Abattoir Ghoul",
+    "processed": {
+      "segments": [
+        {
+          "text": "First strike",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "Whenever a creature dealt damage by this creature this turn dies, you gain life equal to that creature's toughness.",
+          "type": "triggered",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "first strike"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [
+        {
+          "id": "effect-50",
+          "eventPattern": {
+            "eventType": "moveZone",
+            "fromZone": "battlefield",
+            "toZone": "graveyard",
+            "source": {
+              "zone": "battlefield",
+              "subject": "self",
+              "types": [
+                "Creature"
+              ]
+            }
+          },
+          "effect": {
+            "text": "you gain life equal to that creature's toughness."
+          }
+        }
+      ],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Overgrown Pest",
+    "processed": {
+      "segments": [
+        {
+          "text": "When this creature enters, look at the top five cards of your library.",
+          "type": "triggered",
+          "index": 0
+        },
+        {
+          "text": "You may reveal a land or double-faced card from among them and put that card into your hand.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "Put the rest on the bottom of your library in a random order.",
+          "type": "spell",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Nemata, Primeval Warden",
+    "processed": {
+      "segments": [
+        {
+          "text": "Reach",
+          "type": "keyword",
+          "index": 0
+        },
+        {
+          "text": "If a creature an opponent controls would die, exile it instead. When you do, create a 1/1 green Saproling creature token. {G}, Sacrifice a Saproling: Nemata gets +2/+2 until end of turn. {1}{B}, Sacrifice two Saprolings: Draw a card.",
+          "type": "replacement",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "reach"
+        ],
+        "manaSymbols": [
+          "G",
+          "1",
+          "B"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [
+        "reach"
+      ],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Gimli's Fury",
+    "processed": {
+      "segments": [
+        {
+          "text": "Target creature gets +3/+2 until end of turn. If it's legendary, it also gains trample until end of turn.",
+          "type": "spell",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "trample"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Bloodline Culling",
+    "processed": {
+      "segments": [
+        {
+          "text": "Target creature gets -5/-5 until end of turn.",
+          "type": "modal",
+          "index": 0
+        },
+        {
+          "text": "Creature tokens get -2/-2 until end of turn.",
+          "type": "modal",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Diregraf Rebirth",
+    "processed": {
+      "segments": [
+        {
+          "text": "This spell costs {1} less to cast for each creature that died this turn.",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "Return target creature card from your graveyard to the battlefield.",
+          "type": "spell",
+          "index": 0
+        },
+        {
+          "text": "Flashback {5}{B}{G} (You may cast this card from your graveyard for its flashback cost. Then exile it. )",
+          "type": "spell",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "flash",
+          "flashback"
+        ],
+        "manaSymbols": [
+          "1",
+          "5",
+          "B",
+          "G"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Spitting Hydra",
+    "processed": {
+      "segments": [
+        {
+          "text": "This creature enters with four +1/+1 counters on it.",
+          "type": "spell",
+          "index": 0
+        },
+        {
+          "text": "{1}{R}, Remove a +1/+1 counter from this creature: It deals 1 damage to target creature.",
+          "type": "activated",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [],
+        "manaSymbols": [
+          "1",
+          "R"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-51",
+          "cost": {
+            "mana": "{1}{R}"
+          },
+          "effect": {
+            "text": "It deals 1 damage to target creature."
+          },
+          "speed": "instant"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Roalesk, Prime Specimen",
+    "processed": {
+      "segments": [
+        {
+          "text": "Flying",
+          "type": "keyword",
+          "index": 0
+        },
+        {
+          "text": "Whenever Roalesk, Prime Specimen or another permanent you control is turned face up, you may pay {X}. If you do, if X is 1 or more, conjure a duplicate of a random creature card with mana value X into your hand. Cloak it. It gains \"{G/U}: Turn this creature face up\" for as long as it remains face down. Disguise {G}{U}",
+          "type": "triggered",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "flying"
+        ],
+        "manaSymbols": [
+          "X",
+          "G/U",
+          "G",
+          "U"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [
+        "flying"
+      ],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Lunk Errant",
+    "processed": {
+      "segments": [
+        {
+          "text": "Whenever this creature attacks alone, it gets +1/+1 and gains trample until end of turn.",
+          "type": "triggered",
+          "index": 0
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "trample"
+        ],
+        "manaSymbols": []
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Sensei Golden-Tail",
+    "processed": {
+      "segments": [
+        {
+          "text": "Bushido 1",
+          "type": "static",
+          "index": 0
+        },
+        {
+          "text": "{1}{W}, {T}: Put a training counter on target creature. That creature gains bushido 1 and becomes a Samurai in addition to its other creature types. Activate only as a sorcery.",
+          "type": "activated",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "training"
+        ],
+        "manaSymbols": [
+          "1",
+          "W",
+          "T"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [
+        {
+          "id": "effect-52",
+          "cost": {
+            "mana": "{1}{W}{T}",
+            "tap": true
+          },
+          "effect": {
+            "text": "Put a training counter on target creature. That creature gains bushido 1 and becomes a Samurai in addition to its other creature types. Activate only as a sorcery."
+          },
+          "speed": "instant"
+        }
+      ],
+      "keywords": [],
+      "cdas": [],
+      "dependencies": []
+    }
+  },
+  {
+    "name": "Fires of Victory",
+    "processed": {
+      "segments": [
+        {
+          "text": "Kicker {2}{U} (You may pay an additional {2}{U} as you cast this spell. )",
+          "type": "keyword",
+          "index": 0
+        },
+        {
+          "text": "If this spell was kicked, draw a card. Fires of Victory deals damage to target creature or planeswalker equal to the number of cards in your hand.",
+          "type": "spell",
+          "index": 1
+        }
+      ],
+      "metadata": {
+        "keywords": [
+          "kicker"
+        ],
+        "manaSymbols": [
+          "2",
+          "U"
+        ]
+      }
+    },
+    "normalized": {
+      "effects": [],
+      "replacements": [],
+      "triggers": [],
+      "activated": [],
+      "keywords": [
+        {
+          "keyword": "kicker",
+          "cost": "{2}{U} (You may pay an additional {2}{U} as you cast this spell. )"
+        }
+      ],
+      "cdas": [],
+      "dependencies": []
+    }
+  }
+]

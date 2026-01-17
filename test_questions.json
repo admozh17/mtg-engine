@@ -1,0 +1,312 @@
+[
+  {
+    "query": "If a 3/3 indestructible creature is dealt 3 damage, does it die?",
+    "expectedIntents": [
+      "CombatResolution"
+    ],
+    "cardNames": [],
+    "tags": [
+      "combat",
+      "indestructible"
+    ]
+  },
+  {
+    "query": "If I cast Skullclamp on a 1/1 token and it dies, how many cards do I draw?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Skullclamp"
+    ],
+    "tags": [
+      "trigger",
+      "dies"
+    ]
+  },
+  {
+    "query": "What happens if I cast Opt?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Opt"
+    ],
+    "tags": [
+      "scry",
+      "draw"
+    ]
+  },
+  {
+    "query": "What happens if I cast Ponder?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Ponder"
+    ],
+    "tags": [
+      "scry",
+      "draw"
+    ]
+  },
+  {
+    "query": "What happens if I cast Brainstorm?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Brainstorm"
+    ],
+    "tags": [
+      "draw",
+      "card"
+    ]
+  },
+  {
+    "query": "What happens when I cast Counterspell?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Counterspell"
+    ],
+    "tags": [
+      "counter"
+    ]
+  },
+  {
+    "query": "If I cast Cryptic Command, how many modes can I choose?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Cryptic Command"
+    ],
+    "tags": [
+      "spell",
+      "modal"
+    ]
+  },
+  {
+    "query": "If I cast Shock targeting a 2/2 creature, what happens?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Shock"
+    ],
+    "tags": [
+      "damage"
+    ]
+  },
+  {
+    "query": "What happens when I cast Noxious Revival?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Noxious Revival"
+    ],
+    "tags": [
+      "graveyard",
+      "topdeck"
+    ]
+  },
+  {
+    "query": "If I cast Thoughtseize on an opponent, what happens?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Thoughtseize"
+    ],
+    "tags": [
+      "discard",
+      "hand"
+    ]
+  },
+  {
+    "query": "If I cast Hymn to Tourach, what happens?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Hymn to Tourach"
+    ],
+    "tags": [
+      "discard",
+      "hand"
+    ]
+  },
+  {
+    "query": "What happens if I cast Serum Visions?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Serum Visions"
+    ],
+    "tags": [
+      "scry",
+      "draw"
+    ]
+  },
+  {
+    "query": "What happens if I cast Gitaxian Probe?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Gitaxian Probe"
+    ],
+    "tags": [
+      "hand",
+      "draw"
+    ]
+  },
+  {
+    "query": "If I cast Divination, what happens?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Divination"
+    ],
+    "tags": [
+      "draw",
+      "spell"
+    ]
+  },
+  {
+    "query": "What happens when I cast Cultivate?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Cultivate"
+    ],
+    "tags": [
+      "library",
+      "search",
+      "basic land"
+    ]
+  },
+  {
+    "query": "What happens if I play Evolving Wilds?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Evolving Wilds"
+    ],
+    "tags": [
+      "mana",
+      "land"
+    ]
+  },
+  {
+    "query": "What happens when I cast Farseek?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Farseek"
+    ],
+    "tags": [
+      "search",
+      "basic land"
+    ]
+  },
+  {
+    "query": "What happens if I play Sol Ring?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Sol Ring"
+    ],
+    "tags": [
+      "mana",
+      "artifact"
+    ]
+  },
+  {
+    "query": "What happens if I cast Nature's Lore?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Nature's Lore"
+    ],
+    "tags": [
+      "search",
+      "basic land"
+    ]
+  },
+  {
+    "query": "What does Disallow do?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Disallow"
+    ],
+    "tags": [
+      "counter",
+      "replace",
+      "ability"
+    ]
+  },
+  {
+    "query": "What does Negate do?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Negate"
+    ],
+    "tags": [
+      "counter",
+      "noncreature"
+    ]
+  },
+  {
+    "query": "What happens when I cast Rakdos's Return?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Rakdos's Return"
+    ],
+    "tags": [
+      "damage",
+      "creature",
+      "burn"
+    ]
+  },
+  {
+    "query": "If I cast Fact or Fiction, what happens?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Fact or Fiction"
+    ],
+    "tags": [
+      "draw",
+      "effect"
+    ]
+  },
+  {
+    "query": "If I cast Time Walk, what happens?",
+    "expectedIntents": [
+      "CardInteraction"
+    ],
+    "cardNames": [
+      "Time Walk"
+    ],
+    "tags": [
+      "extra turn"
+    ]
+  }
+]

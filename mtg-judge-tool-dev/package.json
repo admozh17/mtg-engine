@@ -1,0 +1,31 @@
+{
+  "name": "mtg-judge-tool-dev",
+  "version": "1.0.0",
+  "description": "Development tools, tests, and benchmarks for MTG Rules Judge",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest",
+    "test:cd20": "vitest __tests__/cd20 --run",
+    "test:cd20:stress": "vitest __tests__/cd20/stress-and-volume.test.ts --run",
+    "test:cd20:ab": "vitest __tests__/cd20/ab-testing.test.ts --run",
+    "test:cd20:integrity": "vitest __tests__/cd20/dictionary-integrity.test.ts --run",
+    "test:cd20:failure": "vitest __tests__/cd20/failure-mode.test.ts --run",
+    "test:cd20:drift": "vitest __tests__/cd20/semantic-drift.test.ts --run",
+    "test:cd20:compound": "vitest __tests__/cd20/compound-query-regression.test.ts --run",
+    "test:cd20:cards": "vitest __tests__/cd20/card-detection.test.ts --run",
+    "test:cd21": "vitest __tests__/cd21 --run",
+    "benchmark": "tsx scripts/benchmark-classifiers.ts",
+    "benchmark:cards": "tsx scripts/benchmark-card-detection.ts",
+    "expand-dictionary": "tsx scripts/expand-card-dictionary-from-db.ts"
+  },
+  "dependencies": {
+    "vitest": "^1.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}
+

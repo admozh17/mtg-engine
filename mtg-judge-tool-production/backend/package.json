@@ -1,0 +1,36 @@
+{
+  "name": "mtg-rules-judge-backend",
+  "version": "1.0.0",
+  "description": "MTG Rules Judge Backend - Express API with Ollama semantic parsing and deterministic rules engine",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "dev:no-ollama": "OLLAMA_ENABLED=false tsx watch src/server.ts",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit",
+    "verify": "tsx scripts/verify-install.ts",
+    "check-ollama": "tsx scripts/check-ollama.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

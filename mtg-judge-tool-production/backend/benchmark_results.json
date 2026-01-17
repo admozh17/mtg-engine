@@ -1,0 +1,110 @@
+{
+  "timestamp": "2025-12-11T19:09:33.781Z",
+  "results": [
+    {
+      "question": "What does Lightning Bolt do?",
+      "category": "simple-card",
+      "success": true,
+      "totalTime": 11140,
+      "answerLength": 44,
+      "modulesExecuted": []
+    },
+    {
+      "question": "What is trample?",
+      "category": "simple-keyword",
+      "success": true,
+      "totalTime": 6771,
+      "answerLength": 176,
+      "modulesExecuted": [
+        "KeywordProcessor",
+        "CombatResolution"
+      ]
+    },
+    {
+      "question": "How does the stack work?",
+      "category": "simple-rules",
+      "success": true,
+      "totalTime": 9862,
+      "answerLength": 112,
+      "modulesExecuted": []
+    },
+    {
+      "question": "A 5/5 creature with trample is blocked by a 2/2 with deathtouch and dress down is on the field",
+      "category": "combat-layers",
+      "success": true,
+      "totalTime": 78,
+      "answerLength": 369,
+      "modulesExecuted": [
+        "ContinuousEffects",
+        "KeywordProcessor",
+        "CombatResolution"
+      ]
+    },
+    {
+      "question": "A 5/5 creature with trample is blocked by a 2/2 with deathtouch and humility and opalescence is on the field",
+      "category": "combat-layers-timestamp",
+      "success": true,
+      "totalTime": 9449,
+      "answerLength": 188,
+      "modulesExecuted": [
+        "ContinuousEffects",
+        "CombatResolution"
+      ]
+    },
+    {
+      "question": "3/3 with double strike and lifelink blocks a 2/2 with double strike",
+      "category": "combat-keywords",
+      "success": true,
+      "totalTime": 12247,
+      "answerLength": 130,
+      "modulesExecuted": []
+    },
+    {
+      "question": "What happens if I cast Opt?",
+      "category": "card-lookup",
+      "success": true,
+      "totalTime": 10053,
+      "answerLength": 100,
+      "modulesExecuted": []
+    },
+    {
+      "question": "What happens if I cast Brainstorm?",
+      "category": "card-lookup",
+      "success": true,
+      "totalTime": 10423,
+      "answerLength": 39,
+      "modulesExecuted": []
+    },
+    {
+      "question": "What happens when I cast Counterspell?",
+      "category": "card-lookup",
+      "success": true,
+      "totalTime": 10588,
+      "answerLength": 112,
+      "modulesExecuted": []
+    },
+    {
+      "question": "If a 3/3 indestructible creature is dealt 3 damage, does it die?",
+      "category": "llm-fallback",
+      "success": true,
+      "totalTime": 10400,
+      "answerLength": 3,
+      "modulesExecuted": []
+    },
+    {
+      "question": "How do Humility and Opalescence interact?",
+      "category": "llm-fallback",
+      "success": true,
+      "totalTime": 7604,
+      "answerLength": 104,
+      "modulesExecuted": [
+        "ContinuousEffects"
+      ]
+    }
+  ],
+  "summary": {
+    "total": 11,
+    "successful": 11,
+    "avgTime": 8965
+  }
+}

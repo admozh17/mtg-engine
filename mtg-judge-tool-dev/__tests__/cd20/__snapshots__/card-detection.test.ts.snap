@@ -1,0 +1,39 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CD21: Smart Card Name Detection > Snapshot Tests > should produce consistent results for known queries 1`] = `
+[
+  {
+    "cards": [
+      "humility",
+    ],
+    "query": "humility is on the board",
+  },
+  {
+    "cards": [
+      "dress down",
+    ],
+    "query": "dress down is on the board",
+  },
+  {
+    "cards": [
+      "rest in peace",
+    ],
+    "query": "rip is on the board",
+  },
+  {
+    "cards": [
+      "birthing pod",
+      "pod",
+    ],
+    "query": "pod triggers",
+  },
+  {
+    "cards": [
+      "birthing pod",
+      "pod",
+      "rest in peace",
+    ],
+    "query": "Does pod trigger if rip is on the field?",
+  },
+]
+`;

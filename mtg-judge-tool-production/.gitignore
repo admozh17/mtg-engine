@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+backend/data/traces/*.jsonl
+backend/data/training-logs/*.jsonl
+backend/data/training-buffer/exports/*.jsonl
+backend/data/feedback/*.json
+backend/data/telemetry/*.json
+backend/data/cd12_modular_trace_log.jsonl
+backend/data/expanded-card-dictionary.txt
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional: Keep directory structure but ignore contents
+# backend/data/traces/.gitkeep
+# backend/data/training-logs/.gitkeep
+# backend/data/training-buffer/exports/.gitkeep

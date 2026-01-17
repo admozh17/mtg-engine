@@ -1,0 +1,413 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========================================
+   ROOT VARIABLES & BASE STYLES
+   ======================================== */
+
+:root {
+  --gold: #d4a85a;
+  --gold-bright: #f0d78c;
+  --gold-dim: #8b7a45;
+  --grimoire-bg: #0a0908;
+  --grimoire-surface: #141210;
+  --grimoire-elevated: #1a1714;
+  --parchment: #e8dcc8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Cormorant Garamond', serif;
+  background: var(--grimoire-bg);
+  color: var(--parchment);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ========================================
+   NOISE TEXTURE OVERLAY
+   ======================================== */
+
+.noise-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1000;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* ========================================
+   MAGICAL BACKGROUND EFFECTS
+   ======================================== */
+
+.grimoire-bg {
+  background: 
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(212, 168, 90, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 40% at 80% 100%, rgba(212, 168, 90, 0.05) 0%, transparent 40%),
+    radial-gradient(ellipse 50% 30% at 10% 90%, rgba(139, 122, 69, 0.06) 0%, transparent 40%),
+    linear-gradient(180deg, #0f0e0c 0%, #0a0908 100%);
+  min-height: 100vh;
+}
+
+/* Floating magical particles */
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: var(--gold);
+  border-radius: 50%;
+  opacity: 0;
+  animation: particle-float 8s ease-in-out infinite;
+  box-shadow: 0 0 6px var(--gold), 0 0 12px var(--gold-dim);
+}
+
+@keyframes particle-float {
+  0%, 100% {
+    opacity: 0;
+    transform: translateY(0) scale(0.5);
+  }
+  10% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 0.3;
+    transform: translateY(-100px) scale(1);
+  }
+  90% {
+    opacity: 0;
+  }
+}
+
+/* ========================================
+   TYPOGRAPHY
+   ======================================== */
+
+.heading-arcane {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: linear-gradient(180deg, var(--gold-bright) 0%, var(--gold) 50%, var(--gold-dim) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 0 40px rgba(212, 168, 90, 0.3);
+}
+
+.text-golden {
+  color: var(--gold);
+}
+
+.text-parchment {
+  color: var(--parchment);
+}
+
+/* ========================================
+   CARD COMPONENTS
+   ======================================== */
+
+.card-grimoire {
+  background: linear-gradient(145deg, #1a1714 0%, #141210 100%);
+  border: 1px solid rgba(212, 168, 90, 0.2);
+  border-radius: 12px;
+  box-shadow: 
+    0 4px 24px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(212, 168, 90, 0.1),
+    0 0 0 1px rgba(0, 0, 0, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.card-grimoire::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at top, rgba(212, 168, 90, 0.03) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+/* Citation card (MTG card style) */
+.citation-card {
+  background: linear-gradient(135deg, #1a1714 0%, #0f0e0c 100%);
+  border: 2px solid var(--gold-dim);
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.citation-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.citation-card:hover {
+  border-color: var(--gold);
+  box-shadow: 0 0 20px rgba(212, 168, 90, 0.2);
+  transform: translateY(-2px);
+}
+
+.citation-card.primary {
+  border-color: var(--gold);
+}
+
+.citation-card.secondary {
+  border-color: rgba(212, 168, 90, 0.4);
+}
+
+.citation-card.context {
+  border-color: rgba(212, 168, 90, 0.2);
+  opacity: 0.8;
+}
+
+/* ========================================
+   INPUT STYLES
+   ======================================== */
+
+.input-arcane {
+  background: rgba(20, 18, 16, 0.8);
+  border: 1px solid rgba(212, 168, 90, 0.3);
+  border-radius: 8px;
+  color: var(--parchment);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.125rem;
+  transition: all 0.3s ease;
+}
+
+.input-arcane:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 
+    0 0 0 3px rgba(212, 168, 90, 0.1),
+    0 0 20px rgba(212, 168, 90, 0.15);
+}
+
+.input-arcane::placeholder {
+  color: rgba(232, 220, 200, 0.4);
+  font-style: italic;
+}
+
+/* ========================================
+   BUTTON STYLES
+   ======================================== */
+
+.btn-arcane {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 0.05em;
+  background: linear-gradient(180deg, #342d21 0%, #252118 100%);
+  border: 1px solid var(--gold-dim);
+  color: var(--gold);
+  border-radius: 6px;
+  padding: 12px 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-arcane::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(212, 168, 90, 0.1) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.btn-arcane:hover {
+  border-color: var(--gold);
+  box-shadow: 0 0 20px rgba(212, 168, 90, 0.3);
+  transform: translateY(-1px);
+}
+
+.btn-arcane:hover::before {
+  opacity: 1;
+}
+
+.btn-arcane:active {
+  transform: translateY(0);
+}
+
+.btn-arcane:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-arcane:disabled:hover {
+  box-shadow: none;
+}
+
+/* ========================================
+   LOADING ANIMATION
+   ======================================== */
+
+.loading-rune {
+  width: 60px;
+  height: 60px;
+  position: relative;
+}
+
+.loading-rune::before,
+.loading-rune::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 2px solid transparent;
+  border-top-color: var(--gold);
+  border-radius: 50%;
+  animation: spin 1.5s linear infinite;
+}
+
+.loading-rune::after {
+  inset: 8px;
+  border-top-color: var(--gold-dim);
+  animation-direction: reverse;
+  animation-duration: 2s;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Pulsing glow for loading state */
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(212, 168, 90, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(212, 168, 90, 0.6);
+  }
+}
+
+/* ========================================
+   SCROLLBAR STYLING
+   ======================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--grimoire-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gold-dim);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
+
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Staggered animation delays */
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
+
+/* ========================================
+   DEBUG PANEL
+   ======================================== */
+
+.debug-panel {
+  background: rgba(10, 9, 8, 0.95);
+  border: 1px solid rgba(212, 168, 90, 0.15);
+  border-radius: 8px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+}
+
+.debug-panel pre {
+  background: rgba(20, 18, 16, 0.5);
+  border-radius: 4px;
+  padding: 12px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media (max-width: 768px) {
+  .heading-arcane {
+    letter-spacing: 0.05em;
+  }
+  
+  .card-grimoire {
+    border-radius: 8px;
+  }
+}
+
+/* ========================================
+   UTILITY CLASSES
+   ======================================== */
+
+.border-gold { border-color: var(--gold); }
+.border-gold-dim { border-color: var(--gold-dim); }
+.bg-grimoire { background-color: var(--grimoire-bg); }
+.bg-grimoire-surface { background-color: var(--grimoire-surface); }
+.bg-grimoire-elevated { background-color: var(--grimoire-elevated); }
+
+/* Golden glow effect */
+.glow-gold {
+  box-shadow: 0 0 20px rgba(212, 168, 90, 0.3);
+}
+
+/* Separator line */
+.separator-gold {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-dim), transparent);
+}

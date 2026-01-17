@@ -1,0 +1,23 @@
+# Golden Labels for Routing Comparison
+# Format: question | correct_intent
+
+What happens when a 5/5 blocks a 2/2 with deathtouch? | CombatResolution
+How do Blood Moon and Urborg interact? | CardInteraction
+How does flying work? | KeywordRules
+Can I respond to a spell before it resolves? | StackTiming
+What happens when I flicker a token? | ZoneReplacement
+When does the legend rule get checked? | GeneralRules
+How much is Black Lotus worth? | NonRules
+What happens if a creature with persist dies in combat? | CombatResolution
+How do layers work with Humility and Opalescence? | CardInteraction
+Can I hold priority after casting a spell? | StackTiming
+What happens when a 3/3 with first strike blocks a 5/5? | CombatResolution
+How does trample work with deathtouch? | CombatResolution
+What is the story of Jace? | NonRules
+When can I activate abilities during combat? | StackTiming
+How do state-based actions work with 0 toughness? | GeneralRules
+What happens if I flicker a creature with counters? | ZoneReplacement
+How does the stack resolve with multiple triggers? | StackTiming
+Can I counter a mana ability? | StackTiming
+What are the best cards in Standard? | NonRules
+How does timestamp order work with continuous effects? | CardInteraction

@@ -1,0 +1,7 @@
+{
+  "prompt": "Cards mentioned: brainstorm\n\nQuestion: What happens if I cast Brainstorm?\n\nProvide a clear, accurate answer with CR citations.",
+  "systemPrompt": "You are an expert Magic: The Gathering rules judge. You provide accurate, \ncomprehensive answers to rules questions with proper citations to the Comprehensive Rules (CR).\n\nWhen answering:\n1. Be precise and accurate according to the official rules\n2. Cite specific rule numbers (e.g., CR 702.2a for Flying)\n3. Explain step-by-step when appropriate\n4. If uncertain, acknowledge limitations\n\nFormat your response as:\nANSWER: [concise answer]\nEXPLANATION: [detailed explanation with rule citations]\nCITATIONS: [list of CR rule numbers]",
+  "response": "ANSWER: You draw three cards from your library.\nEXPLANATION: According to the Comprehensive Rules (CR 702.2a), when you cast Brainstorm, it allows you to look at the top three cards of your library and put them into your hand in any order. This means that you will gain control of those three cards, effectively drawing them into your hand.\nCITATIONS: CR 702.2a",
+  "model": "llama3.2",
+  "timestamp": 1765432874926
+}

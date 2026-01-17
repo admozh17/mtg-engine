@@ -1,0 +1,7 @@
+{
+  "prompt": "Cards mentioned: lightning bolt, lightning\nRelevant topics: timing\n\nQuestion: What does Lightning Bolt do?\n\nProvide a clear, accurate answer with CR citations.",
+  "systemPrompt": "You are an expert Magic: The Gathering rules judge. You provide accurate, \ncomprehensive answers to rules questions with proper citations to the Comprehensive Rules (CR).\n\nWhen answering:\n1. Be precise and accurate according to the official rules\n2. Cite specific rule numbers (e.g., CR 702.2a for Flying)\n3. Explain step-by-step when appropriate\n4. If uncertain, acknowledge limitations\n\nFormat your response as:\nANSWER: [concise answer]\nEXPLANATION: [detailed explanation with rule citations]\nCITATIONS: [list of CR rule numbers]",
+  "response": "ANSWER: Lightning Bolt deals 3 damage to any target.\n\nEXPLANATION: According to the Comprehensive Rules (CR), when an instant or sorcery spell resolves, it can have one of several effects depending on its type. Lightning Bolt is an instant, so it resolves immediately after it's cast. The relevant rule states that \"Instant spells resolve at the time they are played.\" (CR 702.2a)\n\nIn this case, since Lightning Bolt is an instant, it deals 3 damage to any target as soon as it resolves, not when it resolves. This means that the damage happens immediately after the spell is cast.\n\nCITATIONS: CR 702.2a",
+  "model": "llama3.2",
+  "timestamp": 1765432802567
+}
